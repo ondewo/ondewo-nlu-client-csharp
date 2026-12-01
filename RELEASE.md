@@ -2,6 +2,14 @@
 
 *****************
 
+## Release ONDEWO NLU Csharp Client 7.8.0
+
+### Improvements
+
+* Tracking API Version [7.8.0](https://github.com/ondewo/ondewo-nlu-api/releases/tag/7.8.0) ( [Documentation](https://ondewo.github.io/ondewo-nlu-api/) )
+
+*****************
+
 ## Release ONDEWO NLU Csharp Client 7.6.1
 
 ### Bug Fixes
