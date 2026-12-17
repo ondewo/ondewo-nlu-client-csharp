@@ -691,7 +691,7 @@ ondewo_release: spc clone_devops_accounts run_release_with_devops ## Release wit
 
 clone_devops_accounts: ## Clones devops-accounts repo
 	if [ -d $(DEVOPS_ACCOUNT_GIT) ]; then rm -Rf $(DEVOPS_ACCOUNT_GIT); fi
-	git clone git@bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git
+	git clone git@ssh.bitbucket.org:ondewo/${DEVOPS_ACCOUNT_GIT}.git
 
 # Exactly the two credentials this client needs. The grep is ANCHORED on `^NAME=`: the devops files
 # carry '#' comment lines that mention variable names. The values reach the sub-make through its
